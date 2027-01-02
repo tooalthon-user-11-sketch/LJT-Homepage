@@ -43,14 +43,18 @@ Honor
 Publications
 ======
 
-<ul>
-{% for post in site.publications reversed %}
-  <li>
-    <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a><br>
-    {{ post.citation }}
-  </li>
-{% endfor %}
-</ul>
+1. [**SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**]({{ site.baseurl }}/publication/synlogic/)  
+   Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He (2025). *arXiv*. First author.
+2. [**On the Perception Bottleneck of VLMs for Chart Understanding**]({{ site.baseurl }}/publication/perception-bottleneck/)  
+   Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He (2025). *arXiv*. First author.
+3. [**On the Universal Truthfulness Hyperplane Inside LLMs**]({{ site.baseurl }}/publication/universal-truthfulness-hyperplane/)  
+   Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He (2024). *EMNLP 2024*. First author.
+4. [**In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**]({{ site.baseurl }}/publication/in-context-sharpness-as-alerts/)  
+   Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He (2024). *ICML 2024*. Co-author.
+5. [**C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**]({{ site.baseurl }}/publication/c-eval/)  
+   Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He (2023). *NeurIPS 2023*. Co-author.
+6. [**Composing Parameter-Efficient Modules with Arithmetic Operations**]({{ site.baseurl }}/publication/composing-parameter-efficient-modules/)  
+   Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He (2023). *NeurIPS 2023*. Co-author.
 
 Contact
 ======
